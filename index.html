@@ -1,175 +1,136 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Elysium Private Club | Invitation Only</title>
-    <style>
-        * { margin: 0; padding: 0; box-sizing: border-box; }
-        body {
-            font-family: 'Georgia', 'Times New Roman', serif;
-            background: #0a0a0a;
-            color: #e8d5b5;
-            line-height: 1.75;
-        }
-        a { color: #d4af37; text-decoration: none; }
-        .container { max-width: 1080px; margin: 0 auto; padding: 0 24px; }
-
-        header {
-            min-height: 100vh;
-            display: flex;
-            align-items: center;
-            justify-content: center;
-            text-align: center;
-            background: #0a0a0a;
-            position: relative;
-        }
-        header::after {
-            content: '';
-            position: absolute; inset: 0;
-            background: radial-gradient(circle at center, rgba(212,175,55,0.08), transparent 70%);
-        }
-        .hero { position: relative; z-index: 1; padding: 40px 20px; }
-        h1 { font-size: 3.6rem; letter-spacing: 12px; font-weight: 300; color: #d4af37; margin-bottom: 6px; }
-        .subtitle { font-size: 1.05rem; letter-spacing: 8px; color: #c9a96e; margin-bottom: 28px; }
-        .tagline { font-size: 1.15rem; max-width: 620px; margin: 0 auto 36px; color: #e8d5b5; font-style: italic; }
-
-        .btn {
-            display: inline-block;
-            padding: 14px 42px;
-            border: 1px solid #d4af37;
-            color: #d4af37;
-            letter-spacing: 3px;
-            font-size: 0.9rem;
-            transition: all 0.3s;
-        }
-        .btn:hover { background: #d4af37; color: #0a0a0a; }
-
-        section { padding: 100px 0; }
-        h2 {
-            text-align: center;
-            font-size: 2rem;
-            letter-spacing: 6px;
-            color: #d4af37;
-            margin-bottom: 16px;
-            font-weight: 300;
-        }
-        .section-intro {
-            text-align: center;
-            max-width: 680px;
-            margin: 0 auto 48px;
-            color: #c9a96e;
-            font-size: 1.05rem;
-        }
-
-        .about { background: #111111; }
-        .about-content { max-width: 820px; margin: 0 auto; }
-        .about-content p { margin-bottom: 22px; font-size: 1.08rem; }
-
-        .locations { background: #0a0a0a; }
-        .stats-grid {
-            display: grid;
-            grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
-            gap: 28px;
-            max-width: 900px;
-            margin: 0 auto;
-        }
-        .stat-card {
-            background: #161616;
-            border: 1px solid #2a2a2a;
-            padding: 32px 20px;
-            text-align: center;
-        }
-        .stat-card strong {
-            display: block;
-            font-size: 2.4rem;
-            color: #d4af37;
-            letter-spacing: 2px;
-            margin-bottom: 8px;
-        }
-        .stat-card span { color: #c9a96e; letter-spacing: 1px; font-size: 0.95rem; }
-
-        .experience { background: #111111; }
-        .steps {
-            display: grid;
-            grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
-            gap: 36px;
-            max-width: 960px;
-            margin: 0 auto;
-        }
-        .step { text-align: center; }
-        .step-number {
-            font-size: 2.2rem;
-            color: #d4af37;
-            margin-bottom: 12px;
-            letter-spacing: 2px;
-        }
-        .step h3 { color: #d4af37; margin-bottom: 12px; letter-spacing: 1px; font-weight: 400; }
-        .step p { color: #e8d5b5; font-size: 0.98rem; }
-
-        .rules { background: #0a0a0a; text-align: center; }
-        .rules-img {
-            max-width: 100%;
-            height: auto;
-            border: 1px solid #2a2a2a;
-            margin-top: 20px;
-        }
-
-        .membership { background: #111111; }
-        .cards {
-            display: grid;
-            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
-            gap: 36px;
-            max-width: 900px;
-            margin: 0 auto;
-        }
-        .card {
-            background: #161616;
-            border: 1px solid #2a2a2a;
-            padding: 40px 32px;
-        }
-        .card h3 {
-            color: #d4af37;
-            margin-bottom: 20px;
-            letter-spacing: 2px;
-            font-weight: 400;
-        }
-        .card ul { list-style: none; }
-        .card li { margin-bottom: 14px; padding-left: 18px; position: relative; }
-        .card li:before { content: "—"; position: absolute; left: 0; color: #d4af37; }
-
-        footer {
-            padding: 80px 0 40px;
-            text-align: center;
-            color: #8a7a60;
-            font-size: 0.9rem;
-            border-top: 1px solid #222;
-        }
-        footer .logo-text {
-            color: #d4af37;
-            letter-spacing: 6px;
-            font-size: 1.3rem;
-            margin-bottom: 16px;
-        }
-
-        @media (max-width: 768px) {
-            h1 { font-size: 2.6rem; letter-spacing: 8px; }
-            section { padding: 70px 0; }
-        }
-    </style>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Elysium Private Club | Invitation Only</title>
+<style>
+*{margin:0;padding:0;box-sizing:border-box}
+body{font-family:Georgia,'Times New Roman',serif;background:#0a0a0a;color:#e8d5b5;line-height:1.75}
+a{color:#d4af37;text-decoration:none}
+.container{max-width:1080px;margin:0 auto;padding:0 24px}
+header{min-height:100vh;display:flex;align-items:center;justify-content:center;text-align:center;background:#0a0a0a;position:relative}
+header::after{content:'';position:absolute;inset:0;background:radial-gradient(circle at center,rgba(212,175,55,.08),transparent 70%)}
+.hero{position:relative;z-index:1;padding:40px 20px}
+h1{font-size:3.6rem;letter-spacing:12px;font-weight:300;color:#d4af37;margin-bottom:6px}
+.subtitle{font-size:1.05rem;letter-spacing:8px;color:#c9a96e;margin-bottom:28px}
+.tagline{font-size:1.15rem;max-width:620px;margin:0 auto 36px;color:#e8d5b5;font-style:italic}
+.btn{display:inline-block;padding:14px 42px;border:1px solid #d4af37;color:#d4af37;letter-spacing:3px;font-size:.9rem;transition:all .3s}
+.btn:hover{background:#d4af37;color:#0a0a0a}
+section{padding:100px 0}
+h2{text-align:center;font-size:2rem;letter-spacing:6px;color:#d4af37;margin-bottom:16px;font-weight:300}
+.section-intro{text-align:center;max-width:680px;margin:0 auto 48px;color:#c9a96e;font-size:1.05rem}
+.about{background:#111}
+.about-content{max-width:820px;margin:0 auto}
+.about-content p{margin-bottom:22px;font-size:1.08rem}
+.locations{background:#0a0a0a}
+.stats-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:28px;max-width:900px;margin:0 auto}
+.stat-card{background:#161616;border:1px solid #2a2a2a;padding:32px 20px;text-align:center}
+.stat-card strong{display:block;font-size:2.4rem;color:#d4af37;letter-spacing:2px;margin-bottom:8px}
+.stat-card span{color:#c9a96e;letter-spacing:1px;font-size:.95rem}
+.experience{background:#111}
+.steps{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:36px;max-width:960px;margin:0 auto}
+.step{text-align:center}
+.step-number{font-size:2.2rem;color:#d4af37;margin-bottom:12px;letter-spacing:2px}
+.step h3{color:#d4af37;margin-bottom:12px;letter-spacing:1px;font-weight:400}
+.step p{color:#e8d5b5;font-size:.98rem}
+.rules{background:#0a0a0a;text-align:center}
+.rules-img{max-width:100%;height:auto;border:1px solid #2a2a2a;margin-top:20px}
+.membership{background:#111}
+.cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(300px,1fr));gap:36px;max-width:900px;margin:0 auto}
+.card{background:#161616;border:1px solid #2a2a2a;padding:40px 32px}
+.card h3{color:#d4af37;margin-bottom:20px;letter-spacing:2px;font-weight:400}
+.card ul{list-style:none}
+.card li{margin-bottom:14px;padding-left:18px;position:relative}
+.card li:before{content:"—";position:absolute;left:0;color:#d4af37}
+footer{padding:80px 0 40px;text-align:center;color:#8a7a60;font-size:.9rem;border-top:1px solid #222}
+footer .logo-text{color:#d4af37;letter-spacing:6px;font-size:1.3rem;margin-bottom:16px}
+@media(max-width:768px){h1{font-size:2.6rem;letter-spacing:8px}section{padding:70px 0}}
+</style>
 </head>
 <body>
-    <header>
-        <div class="hero">
-            <h1>ELYSIUM</h1>
-            <div class="subtitle">PRIVATE CLUB</div>
-            <p class="tagline">A private sanctuary for those who require absolute discretion.<br>Invitation only.</p>
-            <a href="#about" class="btn">ENTER</a>
-        </div>
-    </header>
-
-    <section class="about" id="about">
-        <div class="container">
-            <h2>ABOUT</h2>
-            <div class="about-content">
-                <p>Elysium Private Club is an invitation-only private space created for a select group of individuals who value privacy, clear hierarchy, and refined experiences.</p>
+<header>
+<div class="hero">
+<h1>ELYSIUM</h1>
+<div class="subtitle">PRIVATE CLUB</div>
+<p class="tagline">A private sanctuary for those who require absolute discretion.<br>Invitation only.</p>
+<a href="#about" class="btn">ENTER</a>
+</div>
+</header>
+<section class="about" id="about">
+<div class="container">
+<h2>ABOUT</h2>
+<div class="about-content">
+<p>Elysium Private Club is an invitation-only private space created for a select group of individuals who value privacy, clear hierarchy, and refined experiences.</p>
+<p>Full membership and decision-making authority are reserved exclusively for male members. Women participate only as guests under the sponsorship of a male member in good standing and hold no independent rights within the Club.</p>
+<p>To maintain absolute privacy, new male membership places open only once every five years. Missing the current window means waiting another five years for the next opportunity.</p>
+<p>Women make up approximately seventy percent of the overall membership. Preferences differ widely. After joining, each member discusses their specific tastes with the manager so that introductions are made only with women who are genuinely interested.</p>
+<p>The Club operates with complete discretion across multiple cities in the Asia-Pacific region, offering a controlled environment where boundaries are respected and confidentiality is absolute.</p>
+</div>
+</div>
+</section>
+<section class="locations" id="locations">
+<div class="container">
+<h2>PRESENCE</h2>
+<p class="section-intro">Elysium maintains a discreet presence across the Asia-Pacific.</p>
+<div class="stats-grid">
+<div class="stat-card"><strong>6</strong><span>Countries</span></div>
+<div class="stat-card"><strong>10,000+</strong><span>Members in Japan</span></div>
+<div class="stat-card"><strong>3,000+</strong><span>Members in Australia</span></div>
+<div class="stat-card"><strong>70%</strong><span>Female ratio</span></div>
+</div>
+<p style="text-align:center;margin-top:32px;color:#c9a96e;font-size:.98rem">Currently active in Japan, Malaysia, Singapore, South Korea, the Philippines, and Australia.</p>
+</div>
+</section>
+<section class="experience" id="experience">
+<div class="container">
+<h2>HOW IT WORKS</h2>
+<p class="section-intro">A clear and controlled process from invitation to participation.</p>
+<div class="steps">
+<div class="step"><div class="step-number">01</div><h3>Invitation</h3><p>Membership is extended only through existing members or internal referral. No public applications are accepted.</p></div>
+<div class="step"><div class="step-number">02</div><h3>Discussion</h3><p>Once accepted, the manager discusses your preferences and expectations to ensure suitable introductions.</p></div>
+<div class="step"><div class="step-number">03</div><h3>Participation</h3><p>Events take place in controlled private settings with strict confidentiality rules in effect at all times.</p></div>
+<div class="step"><div class="step-number">04</div><h3>Discretion</h3><p>All interactions remain private. Unauthorized recording or disclosure results in immediate and permanent removal.</p></div>
+</div>
+</div>
+</section>
+<section class="rules" id="rules">
+<div class="container">
+<h2>MEMBERSHIP NOTICE</h2>
+<p class="section-intro">These terms are absolute and must be understood before any participation.</p>
+<img src="rules.png" alt="Membership Notice" class="rules-img">
+</div>
+</section>
+<section class="membership" id="membership">
+<div class="container">
+<h2>MEMBERSHIP</h2>
+<div class="cards">
+<div class="card">
+<h3>FULL MEMBERS</h3>
+<ul>
+<li>Reserved exclusively for men</li>
+<li>New places open once every five years</li>
+<li>Full decision-making authority</li>
+<li>Access to all private events</li>
+<li>Personal preference matching with the manager</li>
+</ul>
+</div>
+<div class="card">
+<h3>GUESTS</h3>
+<ul>
+<li>Women may attend only as guests</li>
+<li>Must be sponsored by a full member</li>
+<li>No independent membership rights</li>
+<li>Subject to the same confidentiality rules</li>
+</ul>
+</div>
+</div>
+</div>
+</section>
+<footer>
+<div class="logo-text">ELYSIUM</div>
+<p>Private Club · Invitation Only</p>
+<p style="margin-top:20px;font-size:.85rem">All inquiries are handled with absolute discretion.</p>
+</footer>
+</body>
+</html>
